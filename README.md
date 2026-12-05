@@ -3,7 +3,8 @@ Practice your skills or learn about CompTIA A+, Network+, Security+ topics along
 
 
 **CompTIA A+**    
-[CompTIA A+ Jeopardy](https://cybit-prof.github.io/A-plus-jeopardy/)   
+[CompTIA A+ Jeopardy](https://cybit-prof.github.io/a-plus-jeopardy/)   
+[CompTIA A+ PBQs](https://cybit-prof.github.io/a-plus-pbq)  
 
 
 **CompTIA Network+**    
