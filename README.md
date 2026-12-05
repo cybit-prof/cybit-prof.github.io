@@ -15,7 +15,7 @@ Practice your skills or learn about CompTIA A+, Network+, Security+ topics along
 
 
 **CompTIA Security+**  
-[CompTIA Network+ Jeopardy](https://cybit-prof.github.io/secplus-jeopardy/)  
+[CompTIA Security+ Jeopardy](https://cybit-prof.github.io/secplus-jeopardy/)  
 [Cybersecurity for beginners Jeopardy](https://cybit-prof.github.io/cybersec-intro/)  
 
 
