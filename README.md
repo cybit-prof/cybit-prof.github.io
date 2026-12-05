@@ -7,6 +7,7 @@ Practice your skills or learn about CompTIA A+, Network+, Security+ topics along
 
 
 **CompTIA Network+**    
+[CompTIA Network+ Jeopardy](https://cybit-prof.github.io/netplus-jeopardy/)  
 [Subnetting Jeopardy](https://cybit-prof.github.io/subnetting-jeopardy/)  
 [Practice number bases](https://cybit-prof.github.io/number-base/)  
 [Practice IPv4 Address classes](https://cybit-prof.github.io/ipv4-classes/)  
@@ -14,3 +15,5 @@ Practice your skills or learn about CompTIA A+, Network+, Security+ topics along
 
 
 **CompTIA Security+**  
+[CompTIA Network+ Jeopardy](https://cybit-prof.github.io/secplus-jeopardy/)  
+
