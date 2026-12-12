@@ -1,6 +1,8 @@
 # cybit-prof.github.io  
 Practice your skills or learn about CompTIA A+, Network+, Security+ topics along with other topics in IPv4 addresses, subnetting, and cybersecurity.   
 
+**Misc IT**  
+
 
 **CompTIA A+**    
 [CompTIA A+ Jeopardy](https://cybit-prof.github.io/a-plus-jeopardy/)   
@@ -19,6 +21,11 @@ Practice your skills or learn about CompTIA A+, Network+, Security+ topics along
 **CompTIA Security+**  
 [CompTIA Security+ Jeopardy](https://cybit-prof.github.io/secplus-jeopardy/)  
 [CompTIA Security+ PBQs](https://cybit-prof.github.io/secplus-pbq/)  
+
+
+**CompTIA PenTest+**  
+[CompTIA PenTest+ PBQs](https://cybit-prof.github.io/pentest-plus-pbq/)  
+
 
 
 **Cybersecurity topics**  
