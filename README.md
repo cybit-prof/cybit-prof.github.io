@@ -26,6 +26,7 @@ Practice your skills or learn about CompTIA A+, Network+, Security+ topics along
 
 
 **CompTIA PenTest+**  
+[CompTIA PenTest+ Jeopardy](https://cybit-prof.github.io/pentest-plus-jeopardy/)  
 [CompTIA PenTest+ PBQs](https://cybit-prof.github.io/pentest-plus-pbq/)  
 
 
