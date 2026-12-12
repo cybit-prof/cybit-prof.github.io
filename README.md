@@ -1,7 +1,9 @@
 # cybit-prof.github.io  
 Practice your skills or learn about CompTIA A+, Network+, Security+ topics along with other topics in IPv4 addresses, subnetting, and cybersecurity.   
 
-**Misc IT**  
+**Misc IT topics**  
+[ByteBack_IT History Quiz](https://cybit-prof.github.io/it-history/)  
+[Computer Skills Practice](https://cybit-prof.github.io/comp-skills/)
 
 
 **CompTIA A+**    
