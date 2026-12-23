@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<!--CYBIT Skills Assessments. Created by Stan Pieklo and Claude AI on 12/22/26 -->
+<!--
+  HOW TO ADD AN ASSESSMENT
+  Replace a "soon" line with a link line like this one (change YOUR-REPO and the name):
+
+  <li data-type="Hands-On"><a href="https://cybit-prof.github.io/YOUR-REPO/"><span class="name">CYBIT200 Hands-On Assessment</span><span class="tag">Hands-On</span></a></li>
+
+  data-type must match a filter button exactly: "Knowledge" or "Hands-On".
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CYBIT Skills Assessments</title>
+<meta name="description" content="Skills Assessments based on CYBIT courses">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f2f4f7; --surface:#ffffff; --ink:#14213d; --muted:#4f5b73; --line:#d5dae3;
+  --netplus:#1d5fd1; --networking:#0a6f8a;
+  --font-body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-head:"Bricolage Grotesque","Atkinson Hyperlegible",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#0e1424; --surface:#172038; --ink:#e8ecf5; --muted:#a3aec6; --line:#2a3555;
+    --netplus:#7aa7ff; --networking:#63d3ec; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.55 var(--font-body)}
+.wrap{max-width:60rem;margin:0 auto;padding:3rem 1.25rem 4rem}
+.back{display:inline-block;margin:0 0 1.25rem;color:var(--netplus);font-weight:700;text-underline-offset:3px}
+h1{font:800 clamp(2rem,5vw,3.25rem)/1.05 var(--font-head);margin:0 0 .75rem;letter-spacing:-.02em}
+.lede{max-width:40rem;color:var(--muted);margin:0 0 2rem}
+
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 2.5rem}
+.filters button{font:inherit;font-size:.95rem;padding:.4rem .95rem;border:1.5px solid var(--line);
+  background:var(--surface);color:var(--ink);border-radius:999px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--netplus);outline-offset:2px}
+
+section{display:grid;grid-template-columns:13rem 1fr;gap:1rem 2rem;padding:1.75rem 0;
+  border-top:1px solid var(--line)}
+section h2{font:800 1.5rem/1.1 var(--font-head);margin:0;color:var(--c)}
+section .about{margin:.4rem 0 0;font-size:.95rem;color:var(--muted)}
+#cybit200{--c:var(--networking)}
+
+ul{list-style:none;margin:0;padding:0;background:var(--surface);border:1px solid var(--line);
+  border-left:5px solid var(--c);border-radius:6px}
+li+li{border-top:1px solid var(--line)}
+li a{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 1.1rem;
+  color:inherit;text-decoration:none;font-weight:700}
+li a:hover{background:color-mix(in srgb,var(--c) 9%,transparent)}
+li a:hover .name{text-decoration:underline;text-underline-offset:3px}
+.tag{flex:none;font-size:.82rem;font-weight:400;color:var(--c);border:1.5px solid currentColor;
+  padding:.05rem .6rem;border-radius:999px}
+li.soon{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 1.1rem;color:var(--muted)}
+li[hidden]{display:none}
+section[hidden]{display:none}
+
+footer{border-top:1px solid var(--line);padding-top:1.25rem;color:var(--muted);font-size:.9rem}
+footer p{margin:0 0 .6rem;max-width:42rem}
+footer a{color:var(--netplus)}
+@media (max-width:700px){ section{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <a class="back" href="https://cybit-prof.github.io/">&larr; CYBIT Prof home</a>
+  <h1>CYBIT Skills Assessments</h1>
+  <p class="lede">Skills Assessments based on CYBIT courses</p>
+
+  <div class="filters" role="group" aria-label="Filter by assessment type">
+    <button type="button" data-type="all" aria-pressed="true">All</button>
+    <button type="button" data-type="Knowledge" aria-pressed="false">Knowledge</button>
+    <button type="button" data-type="Hands-On" aria-pressed="false">Hands-On</button>
+  </div>
+
+  <section id="cybit200">
+    <div><h2>CYBIT200</h2><p class="about">Networking concepts skills assessments</p></div>
+    <ul>
+      <li class="soon" data-type="Knowledge"><span class="name">CYBIT200 Knowledge Assessment</span><span class="tag">Coming soon</span></li>
+      <li class="soon" data-type="Hands-On"><span class="name">CYBIT200 Hands-On Assessment</span><span class="tag">Coming soon</span></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Something not loading? <a href="https://github.com/cybit-prof/cybit-prof.github.io/issues/new">Report it on GitHub</a>.</p>
+    <p>This site is an independent educational resource. All trademarks belong to their respective owners.</p>
+  </footer>
+</main>
+
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.filters button');
+  var items = document.querySelectorAll('li[data-type]');
+  var sections = document.querySelectorAll('section');
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var t = b.getAttribute('data-type');
+      buttons.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      items.forEach(function (li) { li.hidden = !(t === 'all' || li.getAttribute('data-type') === t); });
+      sections.forEach(function (s) { s.hidden = !s.querySelector('li:not([hidden])'); });
+    });
+  });
+})();
+</script>
+</body>
+</html>
